@@ -4,7 +4,7 @@ import { resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 export const MINIMUM_AGE_MS = 7 * 24 * 60 * 60 * 1000;
-export const lockfiles = ['package-lock.json', 'linkmap-kit/package-lock.json'];
+export const lockfiles = ['package-lock.json'];
 const root = fileURLToPath(new URL('../', import.meta.url));
 
 export function lockedPackages(lock) {

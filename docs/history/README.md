@@ -16,4 +16,4 @@ each was written, and name things that have since changed or gone. The current d
 
 The tree before the rebuild keeps its whole history in the repository, tagged `v0-before-rebuild`.
 
-- [Linkmap repository review, 2026-11-01](reviews/linkmap-2026-11-01.md): main/branch differences, CI evidence and the dependency-age audit.
+- [Linkmap repository review, 2026-11-01](https://github.com/Schorsches/linkmap-kit/blob/main/docs/history/linkmap-2026-11-01.md): main/branch differences, CI evidence and the dependency-age audit.

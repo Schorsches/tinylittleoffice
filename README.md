@@ -70,3 +70,7 @@ When tinylittleoffice.com is down, the same tag runs on GitHub Pages at https://
 A security problem should be reported privately, through the repository's Security tab, never as an issue.
 
 Made by [Aboard](https://aboard.com). MIT License ([LICENSE](LICENSE)).
+
+## Linkmap
+
+Linkmap, the map editor formerly in `linkmap-kit/`, now lives in its own repository: https://github.com/Schorsches/linkmap-kit
